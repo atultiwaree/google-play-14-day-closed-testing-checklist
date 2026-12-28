@@ -70,8 +70,12 @@ Personal Google Play developer accounts created after November 2023 must complet
 - [GOOGLE_GROUP_SETUP.md](./GOOGLE_GROUP_SETUP.md) — Exact Google Group privacy settings and fixing `"App not available"`.
 - [PRODUCTION_ACCESS_FORM_TEMPLATES.md](./PRODUCTION_ACCESS_FORM_TEMPLATES.md) — Side-by-side weak vs. specific answers for Google Play’s Day 14 Production questionnaire.
 
-## Full Web Guides
+## Full Web Guides & Free Tools
 
+- [Interactive Checklist (GitHub Pages)](https://atultiwaree.github.io/google-play-14-day-closed-testing-checklist/)
+- [Get 12 Testers for 14 Days on Google Play (18–20 Physical Phones)](https://variablex.app/12-testers-for-14-days)
+- [Play14 Free Tool: Google Play Day 14 Production Form Answer Builder](https://variablex.app/tools/production-form-generator)
+- [Testers Community Alternative: Closed Testing Options Compared (2027)](https://variablex.app/guides/testers-community-alternative)
 - [Google Play 12 Testers for 14 Days: Practical Checklist (2027)](https://variablex.app/guides/google-play-12-testers-14-days)
 - [Google Play Production Access Rejected ("More Testing Needed"): How to Fix It](https://variablex.app/guides/production-access-rejected-fix)
 - [Google Play Production Access Form Answers: Real Examples (2027)](https://variablex.app/guides/google-play-production-access-form-answers)
